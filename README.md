@@ -93,15 +93,10 @@ A short user guide to how I work. It's no substitute for actually getting to kno
 
 ## Off the Clock
 
-Culture committee member at Multiply, planning events, the office and volunteer days, including packing bags for kids in the foster system. Outside of that: game jams, Blender, and automating my own desktop with Hammerspoon and AutoHotkey. This README used to be a quine (run it with Python and it printed itself). I'm still a little proud of that.
+Culture committee member at Multiply, planning events, the office and volunteer days, including packing bags for kids in the foster system. Outside of that: game jams, Blender, and automating my own desktop with Hammerspoon and AutoHotkey. This README used to be a quine (run it with Python and it printed itself). I've got 3 cats, and they're wonderful. I'm always willing to share photos.
 
 ![Godot](https://img.shields.io/badge/-Godot-118080?style=flat-square&logo=Godot%20Engine&logoColor=white)
 ![Blender](https://img.shields.io/badge/-Blender-118080?style=flat-square&logo=Blender&logoColor=white)
 ![Unity](https://img.shields.io/badge/-Unity-FFFFFF?style=flat-square&logo=Unity&logoColor=black)
 ![Lua](https://img.shields.io/badge/-Lua-2C2D72?style=flat-square&logo=Lua&logoColor=white)
 ![Hammerspoon](https://img.shields.io/badge/-Hammerspoon-FFCC33?style=flat-square&logo=Textpattern&logoColor=white)
-![Lichess](https://img.shields.io/badge/-845-000000?style=flat-square&logo=Lichess&logoColor=white)
-![Valorant](https://img.shields.io/badge/-Silver%201-FA4454?style=flat-square&logo=Valorant&logoColor=white)
-![Pokemon Team](https://img.shields.io/badge/-Crawdaunt%20Sweeper-777BB4?style=flat-square&logo=Pokemon&logoColor=white)
-
-References available on request.
