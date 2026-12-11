@@ -71,8 +71,6 @@ JavaScript, Vue, Node.js, PHP, Laravel, Lumen, REST APIs, MySQL, AWS (S3, CloudF
 
 ## Working With Me
 
-A short user guide to how I work. It's no substitute for actually getting to know each other, but it should save us a few weeks.
-
 **I research before I pick.** When I chose Vue over React, and when I spent a week deciding whether my team should adopt TypeScript, I came back with a recommendation and the reasons behind it. If I disagree with you, expect me to show my work the same way.
 
 **Every line has my name on it.** Whether I wrote it or an AI tool did, I read it before I commit it, and I want a second set of eyes on it in review.
