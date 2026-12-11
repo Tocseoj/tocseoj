@@ -2,7 +2,7 @@
 
 ## Joe Marshall
 
-Software engineer who likes building the tools people depend on every day, then making them boring in the best way: tested, monitored and easy to ship. I've spent 7+ years taking a small company's software from FTP uploads on shared hosting to a three-service AWS platform with CI/CD, and building the software a Fortune 50 client used to run ~150,000 hardware cases through upgrades, onboarding and audits. Self-taught on most of my stack, and happiest when a process is so clear the end user can't get it wrong.
+Software engineer who likes building the tools people depend on every day. I've spent 7+ years taking a small company's software from FTP uploads on shared hosting to a three-service AWS platform with CI/CD, and building the software a Fortune 50 client used to run ~150,000 hardware cases through upgrades, onboarding and audits. Self-taught on most of my stack, and happiest when a process is so clear the end user can't get it wrong.
 
 ## Experience
 
@@ -18,27 +18,26 @@ Part of a small product team (product manager, senior engineer, two engineers an
 
 - Co-designed and built Tailwind, including shared Vue components developed with the team's designer.
 - Co-established and maintained GitHub Actions CI/CD for all three services, with automatic staging deploys and weekly production releases.
-- Wrote most of the team's 200+ PHPUnit and Playwright tests and made them required checks on every pull request.
+- Helped write the team's 200+ PHPUnit and Playwright tests and made them required checks on every pull request.
 - Set up production monitoring with CloudWatch alarms and Honeybadger error tracking, uptime checks and check-ins for scheduled jobs.
-- Helped lead the move to AI coding tools (Copilot, then Claude) with one rule: every line has your name on it, so every line gets read twice.
-- Go-to person for the legacy system and the client codebase; trained the engineer who took over the client work.
+- Go-to person for the legacy system and the client codebase.
 
 ##### Web Developer: May 2019 - Oct 2021
 
 Joined as the company's only developer, inheriting a PHP app on shared hosting that was deployed by overwriting files over FTP.
 
-- Introduced Git version control (GitLab, later GitHub).
+- Introduced Git version control.
 - Taught myself PHP and Laravel, then rebuilt the operations app in Laravel and Vue; it ran in production for years.
 - Started the company's Fortune 50 client work, building custom software inside the client's own platform with Salesforce Marketing Cloud and AMPscript.
-- Received the Andy White Award, Multiply's employee of the year, in 2020.
+- Received the Andy White Award in 2020.
 
 ##### Client software for a Fortune 50 company (across both roles)
 
-- **Auditforce:** designed and built it on my own. Ran 27 consecutive quarterly hardware audits across 50+ labs in 14 countries, coordinating 100+ people per audit and reconciling 20,000-50,000 assets per quarter against the system of record.
-- **Swapforce:** laptop lifecycle platform that grew from upgrade scheduling into the hub for bulk projects, a 7,000+ employee acquisition and new-hire onboarding, with comms in English and Japanese. ~150,000 cases in total.
-- **Passforce:** replaced one shared monthly password with unique day-one passwords for ~18,000 remote new hires a year, delivered with SMS as a second factor.
-- **Mobility:** a separate version of Swapforce for the mobile phone team's process.
-- Ran client meetings on my own with the stakeholders who owned the project budgets.
+- **Audit tooling:** designed and built it on my own. Ran 27 consecutive quarterly hardware audits across 50+ labs in 14 countries, coordinating 100+ people per audit and reconciling 20,000-50,000 assets per quarter against the system of record.
+- **Hardware swaps:** laptop lifecycle platform that grew from upgrade scheduling into the hub for bulk projects, a 7,000+ employee acquisition and new-hire onboarding, with comms in English and Japanese. ~150,000 cases in total.
+- **Password delivery:** replaced one shared monthly password with unique day-one passwords for ~18,000 remote new hires a year, delivered with SMS as a second factor.
+- **Mobility:** a separate version of the Hardware swaps software for the mobile phone team's process.
+- Ran client meetings on my own with the stakeholders.
 
 ### MudLOVE: Warsaw, IN
 
@@ -56,6 +55,7 @@ Joined as the company's only developer, inheriting a PHP app on shared hosting t
 
 ## Projects
 
+- **Stardew Valley mods:** a few quality-of-life mods that have over 150,000 total downloads.
 - **SpotDB:** MERN stack app that used the Spotify API and analyzed tweets about music to score artists.
 - **Recipe Search:** MEAN stack single-page app recommending recipes from the ingredients you have.
 - **eBay scraper:** Django web-scraping side project.
@@ -81,19 +81,19 @@ A short user guide to how I work. It's no substitute for actually getting to kno
 
 **Make the process hard to get wrong.** Most of my client work came down to designing a process thousands of people could follow correctly without help. I bring the same thinking to UIs, docs and deploy pipelines.
 
-**Judge severity for yourself.** A bug report marked critical once had me learning our production hotfix process live, alone, on a Friday. The lesson from the root-cause review: look at the whole situation before you let one report set the priority. Ask me about it sometime.
+**Judge severity for yourself.** A bug report marked critical once had me learning our production hotfix process live, alone, on a Friday. The lesson from the root-cause review: look at the whole situation before you let one report set the priority.
 
 **Fix the workflow, not just the bug.** My first project at my last job was moving the company from FTP uploads to Git. Painful processes are worth fixing.
 
 **Ask me about the systems I know.** For years I was the person teammates came to with questions about the legacy platform and the client codebase.
 
-**Honest note:** client-facing meetings aren't my favorite part of the job, but I've run plenty of them on my own with the people who owned the budget.
+**Honest note:** stakeholder meetings aren't my favorite part of the job, but I've run plenty of them on my own with the people who were making the calls. I'll step up to the work that needs done.
 
 <!-- TODO: how to reach me, focus time, feedback, quirks -->
 
 ## Off the Clock
 
-Culture committee member at Multiply, planning events, the office and volunteer days, including packing bags for kids in the foster system. Outside of that: game jams, Blender, and automating my own desktop with Hammerspoon and AutoHotkey. This README used to be a quine (run it with Python and it printed itself). I've got 3 cats, and they're wonderful. I'm always willing to share photos.
+Culture committee member at Multiply, planning events, the office and volunteer days, including packing bags for kids in the foster system. Outside of that: game jams, Blender, and automating my own desktop with Hammerspoon and AutoHotkey. This README used to be a quine (run it with Python and it printed itself). I've got 3 cats, and they're wonderful. I'm always willing to share photos. Board games have also been a huge hobby of mine, I love reading rulebooks and learning systems. It's no wonder I got into this career.
 
 ![Godot](https://img.shields.io/badge/-Godot-118080?style=flat-square&logo=Godot%20Engine&logoColor=white)
 ![Blender](https://img.shields.io/badge/-Blender-118080?style=flat-square&logo=Blender&logoColor=white)
