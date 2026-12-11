@@ -2,7 +2,7 @@
 
 ## Joe Marshall
 
-Software engineer who likes building the tools people depend on every day. I've spent 7+ years taking a small company's software from FTP uploads on shared hosting to a three-service AWS platform with CI/CD, and building the software a Fortune 50 client used to run ~150,000 hardware cases through upgrades, onboarding and audits. Self-taught on most of my stack, and happiest when a process is so clear the end user can't get it wrong.
+Software engineer who likes building the tools people depend on every day. I've spent 7+ years taking a small company's software from FTP uploads on shared hosting to a three-service AWS platform with CI/CD. During that time, I also built the software a Fortune 50 client used to run ~150,000 hardware cases through upgrades, onboarding and audits. Self-taught on most of my stack, and like the challenge of improving a process until it is so clear the end user can't get it wrong.
 
 ## Experience
 
